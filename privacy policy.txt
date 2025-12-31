@@ -1,0 +1,187 @@
+# Privacy Policy
+
+**Effective Date:** December 31, 2025
+**Last Updated:** December 31, 2025
+
+This Privacy Policy describes how **CaSinplaIS** (“we”, “us”, or “the App”) collects, uses, shares, and protects personal information when you use the App. This policy applies to **all users, including children**, and is designed to comply with applicable data protection laws, including:
+
+* General Data Protection Regulation (**GDPR**)
+* California Consumer Privacy Act / California Privacy Rights Act (**CCPA/CPRA**)
+* Children’s Online Privacy Protection Act (**COPPA**)
+* Google Play **Data Safety** requirements
+
+By using the App, you acknowledge that you have read and understood this Privacy Policy.
+
+---
+
+## 1. Information We Collect
+
+### A. Information You Provide Directly
+
+* **Name**
+  Collected for App functionality and account management.
+* **Email Address**
+  Collected for App functionality and account management, including authentication and account-related communications.
+
+### B. Information Collected Automatically
+
+* **User ID**
+  A unique identifier associated with your account.
+  **Purposes:** App functionality, account management, analytics.
+* **Crash Logs**
+  Automatically collected diagnostic data when the App encounters errors.
+  **Purposes:** App functionality, analytics, performance improvement.
+* **Device or Other IDs**
+  Including device identifiers and advertising identifiers.
+  **Purposes:** App functionality, analytics, advertising, and marketing.
+
+---
+
+## 2. How We Use Personal Information (Purpose Limitation)
+
+We use personal information only for the following purposes:
+
+* Providing core App functionality
+* Creating, managing, and securing user accounts
+* Authenticating users (including third-party sign-in)
+* Monitoring stability, diagnosing crashes, and improving reliability
+* Analyzing usage trends and performance
+* Serving and measuring advertising and marketing (where applicable)
+* Complying with legal obligations and enforcing our terms
+
+Personal data is not used for purposes materially different from those disclosed without appropriate notice or consent.
+
+---
+
+## 3. Children’s Privacy (COPPA Compliance)
+
+The App **may be used by children**, including users under the age of 13.
+
+* We collect only the **minimum personal information necessary** to support App functionality.
+* We do not knowingly collect personal information from children for purposes beyond those disclosed in this policy.
+* Where required by law, **verifiable parental consent** may be obtained before collecting or processing a child’s personal information.
+* Parents or legal guardians may:
+
+  * Review their child’s personal data
+  * Request deletion of their child’s account and data
+  * Withdraw consent for further data collection
+
+Requests relating to children’s data may be submitted at:
+casinplais@hotmail.com
+
+---
+
+## 4. Third-Party Services and SDKs
+
+The App integrates the following third-party services, which may independently collect and process personal data under their own privacy policies:
+
+* **Google Sign-In** – authentication and account access
+* **Firebase** – analytics, crash reporting, backend services
+* **Google AdMob** – advertising, measurement, and marketing
+
+These services may collect identifiers, device data, usage data, and crash information. We encourage users and parents to review the privacy policies of these providers.
+
+---
+
+## 5. Data Sharing and Disclosure
+
+We may share personal information with:
+
+* **Service providers and data processors** acting on our behalf
+* **Analytics and advertising partners**, including Google services
+* **Legal authorities** when required by law or legal process
+* **Business successors** in the event of a merger, acquisition, or asset sale
+
+We do **not sell** personal information for monetary consideration. Certain data sharing for advertising or analytics may be considered “sharing” under CCPA/CPRA.
+
+---
+
+## 6. Google Play Data Safety Disclosure Alignment
+
+In accordance with Google Play requirements:
+
+* Personal data is collected only for disclosed and legitimate purposes
+* Data collection is limited to what is necessary for App functionality
+* Data is transmitted using secure methods
+* Users can request access to or deletion of their data
+* Data practices are consistent with disclosures in Google Play’s **Data Safety** section
+
+---
+
+## 7. Data Retention
+
+We retain personal information for as long as necessary to:
+
+* Provide the App and its features
+* Maintain user accounts
+* Comply with legal and regulatory obligations
+
+**Accounts and associated data are not deleted unless a deletion request is submitted.**
+
+---
+
+## 8. Account and Data Deletion
+
+You may request deletion of your account and associated personal data at:
+https://docs.google.com/forms/d/e/1FAIpQLScNe5sOa1c31Sy6zpV-S423QoladJvmh1H526hzUFKLvh6Q3A/viewform?usp=publish-editor
+
+Upon verification, we will delete personal data from active systems unless retention is required for legal, security, or compliance purposes.
+
+---
+
+## 9. GDPR Rights (EEA and UK Users)
+
+If you are located in the EEA or UK, you have the right to:
+
+* Access your personal data
+* Correct inaccurate or incomplete data
+* Request erasure
+* Restrict or object to processing
+* Request data portability
+* Withdraw consent at any time
+
+**Legal bases for processing** include contract performance, legitimate interests, consent, and legal obligations.
+
+---
+
+## 10. CCPA / CPRA Rights (California Residents)
+
+California residents have the right to:
+
+* Know what personal information is collected, used, or shared
+* Request deletion of personal information
+* Request correction of inaccurate information
+* Opt out of sharing for cross-context behavioral advertising
+* Limit the use of sensitive personal information (if applicable)
+* Not be discriminated against for exercising privacy rights
+
+Requests may be submitted via:
+* https://docs.google.com/forms/d/e/1FAIpQLScNe5sOa1c31Sy6zpV-S423QoladJvmh1H526hzUFKLvh6Q3A/viewform?usp=publish-editor
+* casinplais@hotmail.com
+
+---
+
+## 11. International Data Transfers
+
+Personal data may be processed in jurisdictions outside your country of residence. Appropriate safeguards are implemented where required by law.
+
+---
+
+## 12. Data Security
+
+We apply reasonable administrative, technical, and organizational safeguards to protect personal data. No system can guarantee absolute security.
+
+---
+
+## 13. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Updates will be posted in the App with a revised effective date.
+
+---
+
+## 14. Contact Information
+
+For privacy-related questions or requests:
+
+**Email:** casinplais@hotmail.com
+
